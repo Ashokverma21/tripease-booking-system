@@ -1,0 +1,29 @@
+# Python / Django
+__pycache__/
+*.py[cod]
+.env
+*.log
+
+# Django static & media
+media/
+staticfiles/
+
+# PostgreSQL
+*.sql
+*.dump
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# React / Node
+node_modules/
+dist/
+build/
+
+# OS / IDE
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

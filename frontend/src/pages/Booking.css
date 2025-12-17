@@ -1,0 +1,82 @@
+.bookings-container {
+  max-width: 900px;
+  margin: auto;
+  padding: 20px;
+}
+
+.bookings-container h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.empty {
+  text-align: center;
+  color: #777;
+}
+
+/* Card header */
+.booking-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+/* Badge */
+.badge {
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.badge.flight {
+  background: #e0f2ff;
+  color: #0077cc;
+}
+
+.badge.train {
+  background: #e7ffe7;
+  color: #1a8f1a;
+}
+
+/* Status */
+.status {
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.status.confirmed {
+  color: green;
+}
+
+.status.pending {
+  color: orange;
+}
+
+.status.cancelled {
+  color: red;
+}
+
+/* Actions */
+.booking-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.booking-actions button {
+  padding: 8px 14px;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+  background: #222;
+  color: #fff;
+}
+
+.booking-actions button:hover {
+  opacity: 0.9;
+}
+
+.booking-actions .cancel-btn {
+  background: #d9534f;
+}
